@@ -1,7 +1,7 @@
 # Sistema Web de Criptografía Integral con Firma Digital
 
 Proyecto final de Criptografía, Universidad Tecnológica de Panamá, Centro Regional de Veraguas, grupo 4S3222.
-Facilitadora: Vanessa Núñez M.
+Facilitadora: Vanessa Núñez.
 Autores: Fabian Moreno, Luis Gonzaléz
 
 ## Módulos
